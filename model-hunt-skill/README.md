@@ -45,6 +45,9 @@ Tried on 24 December 2026.
 
 ## Measured on 24 December 2026
 
+- In Claude Code, WebSearch returns a summary written by a small model, not the page text. The findings below came from another search tool that shows raw text, so they don't fully apply on Macserver.
+- On Macserver, version 2.2.0 saw 137 models, but the summaries described only about 33, and 9 had grams and time. Sonnet and Opus 5.5 both stopped within 46 to 91 seconds.
+
 - Searches for broad products (planter, vase, coaster set, desk organizer, fruit bowl) gave 1 to 5 models each with 100 or more ratings. Key holders, candle holders and lamps gave none with grams.
 - Popular models often have several print profiles, and results then show no grams. The designer's description sometimes does.
 - Creality Cloud was tested as third site. It shows grams and time, but not how many people rated, so nothing can pass. Its terms were not found. Nexprint shows ratings from hardly anyone.

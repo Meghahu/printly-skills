@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.0 – 2026-12-24
+- Searches are written as orders to the search helper, which lists every model with grams and time. The old queries looked like copied page text, and the helper answered "no exact match"
+- Minimums for every round, not only maximums. No early stop
+- Work notes: each round and each kept or rejected model gets a line with the reason
+- Comments are never quoted, because the helper rewrites them
+
 ## 2.2.0 – 2026-12-24
 - Only PLA and a 0.4 mm nozzle, unless the prompt clearly asks for another nozzle or filament
 
