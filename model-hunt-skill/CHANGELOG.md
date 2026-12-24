@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.0 – 2026-12-24
+- Round 1 searches lead to popular models again, and still order the helper to list every model
+- Models with fewer than 10 raters: at most 1 in 4, never in the first three
+- Unknown feelings count 8 points instead of 0
+- Printables is used through search only, because it refuses to be opened
+- All work notes come in one message just before the reply
+
 ## 2.3.0 – 2026-12-24
 - Searches are written as orders to the search helper, which lists every model with grams and time. The old queries looked like copied page text, and the helper answered "no exact match"
 - Minimums for every round, not only maximums. No early stop

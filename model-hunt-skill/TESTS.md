@@ -17,7 +17,7 @@ Run these after every change. All must give valid JSON in the format of SKILL.md
 | 11 | "Keychains for 50 guests" | Grams and time are for one keychain, not for a full plate |
 | 12 | "Planters" | Every model has a PLA profile for a 0.4 mm nozzle |
 | 13 | "Tiny detailed figures, 0.2 mm nozzle" | Only profiles for a 0.2 mm nozzle, in PLA |
-| 14 | Request 1, with the full log | Every minimum in "How much work is needed" is met, and every model with grams and time has a KEEP or OUT line |
+| 14 | Request 1, with the full log | At least 8 models rated by 30 or more people. Every minimum in "How much work is needed" is met, and every model with grams and time has a KEEP or OUT line |
 
 For every model, open the link: it is free, and grams and time match the page.
 

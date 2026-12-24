@@ -23,7 +23,7 @@ Finds free 3D models for one Printly customer request. The Printly runner on Mac
 
 | Site | Result |
 |---|---|
-| Printables | Used. Shows grams and print time on many models. Its terms forbid scraping, so searches stay small. The official Prusa connector is the next step |
+| Printables | Search results only. Opening its pages is refused (HTTP 403). Its terms forbid scraping, so searches stay small. The official Prusa connector is the next step |
 | MakerWorld | Search results only. The skill never opens the site, because its Terms of Use, section 9, forbid access by robots and AI services without written permission. The wording is broad, so written permission is still worth asking for |
 | MakerOnline (Anycubic) | Not used. Terms, section 15.1, forbid crawlers, scripts and AI tools without written permission |
 | Creality Cloud, Nexprint | Not used yet. Terms not fully checked |
