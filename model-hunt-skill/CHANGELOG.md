@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.0 – 2026-12-25
+- Numbers decide first: proven means 100 or more raters, 4.7 or higher and 500 or more downloads
+- 30 to 99 raters: only at the end, at most 1 in 5, with a warning. Fewer than 30: out
+- Proof counts 50 of 100 points and includes likes. What people write counts 10 instead of 30, and is no longer searched for
+- Searches start from MakerWorld's popular lists, then look up those models by name
+- Popular models with several print profiles are kept, with grams estimated from the print time and marked in the note
+- No more special places for loved or little-known models
+- Reply format unchanged (version 1)
+
 ## 2.4.0 – 2026-12-24
 - Round 1 searches lead to popular models again, and still order the helper to list every model
 - Models with fewer than 10 raters: at most 1 in 4, never in the first three

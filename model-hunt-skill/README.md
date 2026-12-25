@@ -53,3 +53,9 @@ Tried on 24 December 2026.
 - Creality Cloud was tested as third site. It shows grams and time, but not how many people rated, so nothing can pass. Its terms were not found. Nexprint shows ratings from hardly anyone.
 - Comments of other people do appear in search results, but mostly in results without grams. A second search for the grams of a loved model failed each time it was tried. Adding "cute" and "gift" to the search finds charming models that do show grams.
 - Two numbers before "Boost" are likes and saves. Checked with one model, whose likes and downloads matched other pages. Models that are saved far more often than downloaded are the ones people want.
+
+## Measured on 25 December 2026
+
+- Models with one print profile show grams, but seldom have 100 raters. Key holders: 8 to 42 people. The popular ones have several profiles, 100 to 254 people on one profile, and show no grams.
+- Grams per print hour of 30 known models: median 35, from 15 to 62. With 30 g per hour, 26 of 30 were within 50% of the real weight. The worst was double.
+- MakerWorld topic pages (`/more-models/`) list popular names. Searching a name with its designer finds the model page.
