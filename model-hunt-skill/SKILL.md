@@ -292,7 +292,7 @@ So **every MakerWorld number search and look-up has two parts: what to find, and
 
 **Round 1: what is popular.** Two searches per product on MakerWorld, 20 to 24 in all, in one turn:
 
-1. **Popular list:** `<product> 3d print model download MakerWorld more-models. These are topic pages with lists of popular models. List EVERY model name with its designer and the numbers after it, highest first. Copy exactly`
+1. **Popular list:** `<product> 3d print model download MakerWorld more-models. These are topic pages with lists of popular models. Name the 15 most popular models on these pages, one line each: model name, designer, and the two numbers shown with it. Short facts only, no page text`
 2. **Numbers:** `MakerWorld <product> Print Files 1 Plate k 4.9 PLA g Boost k Reviews & Ratings (500). These are words found on popular model pages, not a text to match exactly. Prefer models that hundreds of people rated, also with several print files`, followed by the second part from above
 
 In the same turn, on Printables, for the best product: `Popular free <product> models on Printables with print time and grams. List every model with link, grams, print time, rating and number of makes`
