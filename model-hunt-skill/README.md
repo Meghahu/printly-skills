@@ -13,6 +13,7 @@ Finds free 3D models for one Printly customer request. The Printly runner on Mac
 |---|---|
 | Sites | Site list. First check that the site's terms allow it and that its pages show grams and print time |
 | What throws a model out | Must-haves and Red flags |
+| What happens with too few good models | Fill up to 10 |
 | The printer | Printly's printer |
 | What counts more | The score |
 | Length and mix of the list, split between sites | Step 6 |
@@ -59,3 +60,12 @@ Tried on 24 December 2026.
 - Models with one print profile show grams, but seldom have 100 raters. Key holders: 8 to 42 people. The popular ones have several profiles, 100 to 254 people on one profile, and show no grams.
 - Grams per print hour of 30 known models: median 35, from 15 to 62. With 30 g per hour, 26 of 30 were within 50% of the real weight. The worst was double.
 - MakerWorld topic pages (`/more-models/`) list popular names. Searching a name with its designer finds the model page.
+
+## Measured on 30 December 2026
+
+- Opening a MakerWorld page is refused: HTTP 403 with a bot check, also for WebFetch. Its terms, section 9, forbid crawlers, scrapers and AI services, so don't work around it. No public API was found. The Wayback Machine had 1 of 5 pages.
+- Named characters have few raters. For Crayon Shin-chan, the most rated model had 24, so version 3.0.0 returned nothing, twice.
+- Look-up wording, the same 10 models each time. One search per model found the page of 9 with the long order and of 8 with the short question, but for one model only the short question gave the print times. Two titles in one search lost about half of the models. So the short question, with the exact title in quotes, is the retry.
+- Pages with several print profiles show no grams in search results, whatever the wording.
+- "Extended" searches found no more than standard ones.
+- Prusa has an official connector for Printables (https://mcp.prusa3d.com/mcp, beta, sign-in with a Prusa account). Not tested. Its terms don't say whether business use is allowed.

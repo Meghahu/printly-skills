@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.1.0 – 2026-12-30
+- Fewer than 10 good models: the list is filled up to 10 with the best of the rest, each with a warning. Fewer than 5: every exact match, up to 25, and related ones up to 15. Before, a request such as one named character came back empty
+- Order of the added models: nearly proven, exact matches with few ratings, exact ones that need glue, the same character in another outfit or pose, then side characters and related products
+- Added models may need glue, and their grams may be estimated. Material not shown counts as PLA. Print time is still never guessed
+- Requests for a named character keep all searches on that name, also in its own language and in Chinese
+- Look-ups use the exact page title in quotes, one model per search. Two models in one search lost one of them
+- Links without a summary count as seen and are looked up. Before, more than half of the fitting pages were never judged
+- Text and field disagree: the field counts
+- At most 75 searches, and the notes no longer claim that time ran out
+- Reply format unchanged (version 1)
+
 ## 3.0.0 – 2026-12-25
 - Numbers decide first: proven means 100 or more raters, 4.7 or higher and 500 or more downloads
 - 30 to 99 raters: only at the end, at most 1 in 5, with a warning. Fewer than 30: out
